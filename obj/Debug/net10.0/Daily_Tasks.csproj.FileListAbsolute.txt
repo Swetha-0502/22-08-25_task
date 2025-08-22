@@ -1,0 +1,14 @@
+D:\C#\Daily_Tasks\bin\Debug\net10.0\Daily_Tasks.exe
+D:\C#\Daily_Tasks\bin\Debug\net10.0\Daily_Tasks.deps.json
+D:\C#\Daily_Tasks\bin\Debug\net10.0\Daily_Tasks.runtimeconfig.json
+D:\C#\Daily_Tasks\bin\Debug\net10.0\Daily_Tasks.dll
+D:\C#\Daily_Tasks\bin\Debug\net10.0\Daily_Tasks.pdb
+D:\C#\Daily_Tasks\obj\Debug\net10.0\Daily_Tasks.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\Daily_Tasks\obj\Debug\net10.0\Daily_Tasks.AssemblyInfoInputs.cache
+D:\C#\Daily_Tasks\obj\Debug\net10.0\Daily_Tasks.AssemblyInfo.cs
+D:\C#\Daily_Tasks\obj\Debug\net10.0\Daily_Tasks.csproj.CoreCompileInputs.cache
+D:\C#\Daily_Tasks\obj\Debug\net10.0\Daily_Tasks.dll
+D:\C#\Daily_Tasks\obj\Debug\net10.0\refint\Daily_Tasks.dll
+D:\C#\Daily_Tasks\obj\Debug\net10.0\Daily_Tasks.pdb
+D:\C#\Daily_Tasks\obj\Debug\net10.0\Daily_Tasks.genruntimeconfig.cache
+D:\C#\Daily_Tasks\obj\Debug\net10.0\ref\Daily_Tasks.dll
